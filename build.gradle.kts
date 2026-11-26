@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "com.github.ivw"
-version = "1.0"
+version = "1.1"
 
 kotlin {
   jvmToolchain(21)
@@ -23,10 +23,9 @@ repositories {
 dependencies {
   intellijPlatform {
     create("IC", "2024.2.5")
+    bundledModule("intellij.platform.vcs.impl")
     testFramework(org.jetbrains.intellij.platform.gradle.TestFrameworkType.Platform)
 
-    // Add necessary plugin dependencies for compilation here, example:
-    // bundledPlugin("com.intellij.java")
   }
 }
 
@@ -37,7 +36,7 @@ intellijPlatform {
     }
 
     changeNotes = """
-      Initial version
+      Expand refreshed commit trees and add an IDE-wide directory grouping preference.
     """.trimIndent()
   }
 

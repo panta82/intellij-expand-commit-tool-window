@@ -13,16 +13,19 @@
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
     <description><![CDATA[
-    Fully expands the local changes every time you open the commit tool window.
+    Expands local changes when you open the Commit tool window and when its tree refreshes. Can group changes by directory across all projects.
   ]]></description>
 
     <!-- Product and plugin compatibility requirements.
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
     <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.vcs</depends>
 
     <!-- Extension points defined by the plugin.
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
     <extensions defaultExtensionNs="com.intellij">
+        <advancedSetting id="commit.tree.group.by.directory" default="true"
+                         groupKey="group.advanced.settings.vcs" bundle="messages.CommitTreeBundle"/>
 
     </extensions>
 

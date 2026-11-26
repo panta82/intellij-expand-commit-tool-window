@@ -1,17 +1,14 @@
 package com.github.ivw.expandcommittoolwindow
 
-import com.intellij.ide.*
-import com.intellij.openapi.actionSystem.*
-import com.intellij.openapi.wm.*
-import com.intellij.openapi.wm.ex.*
+import com.intellij.openapi.components.service
+import com.intellij.openapi.wm.ToolWindow
+import com.intellij.openapi.wm.ToolWindowId
+import com.intellij.openapi.wm.ex.ToolWindowManagerListener
 
 class ExpandCommitToolWindowListener : ToolWindowManagerListener {
   override fun toolWindowShown(toolWindow: ToolWindow) {
-    if (toolWindow.id == "Commit") {
-      toolWindow.contentManager.contents.getOrNull(0)?.preferredFocusableComponent
-        ?.let { DataManager.getInstance().getDataContext(it) }
-        ?.getData(PlatformDataKeys.TREE_EXPANDER)
-        ?.expandAll()
+    if (toolWindow.id == ToolWindowId.COMMIT) {
+      service<CommitTreeWatcher>().windowShown(toolWindow)
     }
   }
 }

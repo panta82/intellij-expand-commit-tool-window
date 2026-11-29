@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <plugin id="com.github.panta82.expand-commit-tool-window" version="1.2"
+          url="https://github.com/panta82/intellij-expand-commit-tool-window/releases/download/v1.2/panta-expand-commit-tool-window-1.2.zip">
+    <idea-version since-build="242"/>
+    <name>Always Expand Commit Tool Window (Panta)</name>
+    <vendor>Panta</vendor>
+    <description>Expand changed folders on refresh and group the Commit tree by directory across projects.</description>
+  </plugin>
+</plugins>

@@ -1,1 +1,1 @@
-rootProject.name = "expand-commit-tool-window"
+rootProject.name = "panta-expand-commit-tool-window"

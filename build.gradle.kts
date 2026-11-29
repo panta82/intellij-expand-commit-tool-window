@@ -4,8 +4,8 @@ plugins {
   id("org.jetbrains.intellij.platform") version "2.6.0"
 }
 
-group = "com.github.ivw"
-version = "1.1"
+group = "com.github.panta82"
+version = "1.2"
 
 kotlin {
   jvmToolchain(21)
@@ -36,7 +36,7 @@ intellijPlatform {
     }
 
     changeNotes = """
-      Expand refreshed commit trees and add an IDE-wide directory grouping preference.
+      The fork now has its own plugin ID and receives updates from its GitHub releases.
     """.trimIndent()
   }
 
